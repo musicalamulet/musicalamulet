@@ -1,0 +1,14 @@
+---
+layout: base.njk
+---
+<div class="printed-grid">
+    <img src="{{ item.image_url }}" alt="Product Image">
+    <div class="details">
+        <h1>{{ item.title }}</h1>
+        <table>
+            <tr><td>Available Sizes:</td><td>{{ item.sizes }}</td></tr>
+            <tr><td>Material:</td><td>{{ item.material }}</td></tr>
+        </table>
+        <a href="{{ item.ls_url }}" class="btn">Order Now</a>
+    </div>
+</div>

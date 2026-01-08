@@ -1,0 +1,11 @@
+---
+pagination:
+  data: products
+  size: 1
+  alias: item
+permalink: "p/{{ item.id | slugify }}/index.html"
+---
+
+{# This code dynamically picks the template based on the 'type_slug' column #}
+{% set template_name = "type-" + item.type_slug + ".njk" %}
+{% include template_name %}

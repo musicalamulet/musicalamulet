@@ -1,0 +1,12 @@
+---
+layout: base.njk
+---
+<h1>{{ item.title }}</h1>
+<div class="wallpaper-preview">
+    <img src="{{ item.image_url }}" id="main-preview" class="desktop-view">
+    <div class="toggle-buttons">
+        <button onclick="document.getElementById('main-preview').className='phone-view'">Phone</button>
+        <button onclick="document.getElementById('main-preview').className='desktop-view'">Desktop</button>
+    </div>
+</div>
+<a href="{{ item.ls_url }}" class="btn">Download HD Wallpaper</a>

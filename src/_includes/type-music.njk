@@ -1,0 +1,24 @@
+---
+layout: base.njk
+---
+<div class="container">
+    <div class="music-player-layout">
+        <div class="music-meta">
+            <h1>{{ item.title }}</h1>
+            <p>Category: {{ item.type_name }}</p>
+        </div>
+
+        <div class="preview-box music-player">
+            <div class="music-info">
+                <h2>Audio Preview</h2>
+                <p>Click play to listen before purchasing</p>
+            </div>
+            <audio controls src="{{ item.preview_url }}"></audio>
+        </div>
+
+        <div class="purchase-box">
+            <a href="{{ item.ls_url }}" class="btn btn-primary">Download Track (Stripe/UPI)</a>
+            <a href="{{ item.boosty_url }}" class="btn btn-secondary">Buy on Boosty (Russia)</a>
+        </div>
+    </div>
+</div>

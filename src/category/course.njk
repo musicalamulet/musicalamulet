@@ -1,0 +1,44 @@
+---
+layout: base.njk
+title: Courses & Education
+---
+<div class="container">
+    <h1>Courses & Learning Materials</h1>
+    
+    <table class="product-table">
+        <thead>
+            <tr>
+                <th>Preview</th>
+                <th>Product ID</th>
+                <th>Product Name</th>
+                <th>Description</th>
+                <th>Link</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% set count = 0 %}
+            {% for item in products %}
+                {% if item.type_slug == "course" %}
+                    {% set count = count + 1 %}
+                    <tr id="prod-{{ item.id }}" class="product-row">
+                        <td><img src="{{ item.image_url }}" width="60" style="border-radius: var(--radius);"></td>
+                        <td><code>#{{ item.id }}</code></td>
+                        <td><strong>{{ item.title }}</strong></td>
+                        <td>{{ item.description | truncate(60) }}</td>
+                        <td><a href="/p/{{ item.id }}/" class="btn-small">View</a></td>
+                    </tr>
+                {% endif %}
+            {% endfor %}
+
+            {% if count == 0 %}
+                <tr>
+                    <td colspan="5" style="text-align:center; padding: 80px 20px;">
+                        <p style="opacity: 0.6; font-size: 1.2rem;">Currently no products available in this category.</p>
+                        <br>
+                        <a href="/" class="btn btn-primary">Back to Directory</a>
+                    </td>
+                </tr>
+            {% endif %}
+        </tbody>
+    </table>
+</div>

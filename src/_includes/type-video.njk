@@ -1,0 +1,12 @@
+---
+layout: base.njk
+---
+<h1>{{ item.title }}</h1>
+<div class="video-container">
+    <video controls loop muted playsinline poster="{{ item.thumbnail }}">
+        <source src="{{ item.video_preview_url }}" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+</div>
+<p>{{ item.description }}</p>
+<a href="{{ item.ls_url }}" class="btn">Buy Commercial License</a>

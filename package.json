@@ -1,0 +1,23 @@
+{
+  "name": "musicalamulet",
+  "version": "1.0.0",
+  "description": "Musical Amulet - A data-driven product directory powered by Eleventy and Google Sheets.",
+  "main": "index.js",
+  "scripts": {
+    "start": "eleventy --serve",
+    "build": "eleventy",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "eleventy",
+    "static-site",
+    "music-directory"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@11ty/eleventy": "^3.1.2",
+    "axios": "^1.13.2",
+    "dotenv": "^17.2.3"
+  }
+}

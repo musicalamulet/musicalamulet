@@ -1,0 +1,16 @@
+---
+layout: base.njk
+---
+<h1>{{ item.title }}</h1>
+<div class="software-info">
+    <h3>Why use this tool?</h3>
+    <ul class="checkmark-list">
+        {% for feature in item.features.split(',') %}
+        <li>✅ {{ feature }}</li>
+        {% endfor %}
+    </ul>
+    <div class="specs">
+        <strong>Requires:</strong> {{ item.system_requirements }}
+    </div>
+    <a href="{{ item.ls_url }}" class="btn">Get Access Code</a>
+</div>

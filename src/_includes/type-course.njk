@@ -1,0 +1,14 @@
+---
+layout: base.njk
+---
+<article class="course-page">
+    <h1>{{ item.title }}</h1>
+    <div class="trust-badge">Verified Resource</div>
+    <div class="content">
+        {{ item.long_description | safe }}
+    </div>
+    <div class="affiliate-box">
+        <p>Recommended by Musical Amulet</p>
+        <a href="{{ item.affiliate_url }}" class="btn-gold">View Details</a>
+    </div>
+</article>

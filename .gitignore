@@ -1,0 +1,13 @@
+# Security: Do NOT upload your secrets
+.env
+
+# Dependencies: No need to upload these (GitHub will install them during build)
+node_modules/
+
+
+# Build Output: No need to upload the generated site
+_site/
+
+# System files
+.DS_Store
+Thumbs.db
